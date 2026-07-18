@@ -1,3 +1,4 @@
 # DEMO
 This is my first github repo
-Author - Sathya Pillai
+<br>
+Author - Sathya Pillai (the GOAT)
